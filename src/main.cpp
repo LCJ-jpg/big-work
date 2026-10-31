@@ -86,7 +86,7 @@ void printResult(const Result &result)
 
 int main()
 {
-    TargetManager target_manager;
+    rm::TargetManager target_manager;
 
     for (const auto &frame : testFrames())
     {
